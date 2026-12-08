@@ -1,0 +1,611 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OmGTU Schedule Parser//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Пары ОмГТУ (ИСТ-261/2)
+X-WR-TIMEZONE:Asia/Omsk
+BEGIN:VEVENT
+UID:0890e92284834f4d943cc6d95fff15ec@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261207T094000
+DTEND;TZID=Asia/Omsk:20261207T111000
+SUMMARY:[Лабораторные работы] Программирование (ИСТ-261/2)
+LOCATION:1-344 (УЛК-1
+DESCRIPTION:Преподаватель: асс. СИМОНЕНКО А.Е.\nТип: Лабораторные работы\nАудитория: 1-344 (УЛК-1\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:5494c4f852a6f57377edcff6468aecf4@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261207T113500
+DTEND;TZID=Asia/Omsk:20261207T130500
+SUMMARY:[Практические занятия] Проектная деятельность
+LOCATION:6-407 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. АНАШКИНА Н.А.\nТип: Практические занятия\nАудитория: 6-407 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:e37fcb350ca0d963711954639c38a999@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261207T131500
+DTEND;TZID=Asia/Omsk:20261207T144500
+SUMMARY:[Лекция] Инфографика
+LOCATION:6-210 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лекция\nАудитория: 6-210 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:5c464cd150128add907e68ae6445d341@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261207T151000
+DTEND;TZID=Asia/Omsk:20261207T164000
+SUMMARY:[Лекция] Инфографика
+LOCATION:6-210 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лекция\nАудитория: 6-210 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:bbdb3eab011829396f152f106e2d5cc3@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261208T080000
+DTEND;TZID=Asia/Omsk:20261208T093000
+SUMMARY:[Лекция] Математика
+LOCATION:8-220 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Лекция\nАудитория: 8-220 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:5b871a88697a9d3ac10d9b89c4391ecf@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261208T094000
+DTEND;TZID=Asia/Omsk:20261208T111000
+SUMMARY:[Лекция] Программное и техническое обеспечение  цифровых систем и технологий
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:25cb049a2c7f0e4a8aab1087432614fc@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261208T113500
+DTEND;TZID=Asia/Omsk:20261208T130500
+SUMMARY:[Лабораторные работы] Физика (ИСТ-261/2)
+LOCATION:Г-306 (Главный корпус
+DESCRIPTION:Преподаватель: асс. ГЛУХОВЕРЯ Е.Г.\nТип: Лабораторные работы\nАудитория: Г-306 (Главный корпус\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3873e11156786e1f23c884d2fcf6e8@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261208T131500
+DTEND;TZID=Asia/Omsk:20261208T144500
+SUMMARY:[Практические занятия] Основы российской государственности
+LOCATION:7-403 (УЛК-7
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Практические занятия\nАудитория: 7-403 (УЛК-7
+END:VEVENT
+BEGIN:VEVENT
+UID:da510808ecc907f32200776b398ab53e@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261209T113500
+DTEND;TZID=Asia/Omsk:20261209T130500
+SUMMARY:[Практические занятия] Физическая культура и спорт (ИСТ-261/2)
+LOCATION:ФК-Спортзал (Физкультурно-оздоровительный комплекс
+DESCRIPTION:Преподаватель: доц.\, к.н. АЛЬЖАНОВ Х.Х.\nТип: Практические занятия\nАудитория: ФК-Спортзал (Физкультурно-оздоровительный комплекс\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:652d8c93b9fee8c1ed26b8bd08299e12@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261209T131500
+DTEND;TZID=Asia/Omsk:20261209T144500
+SUMMARY:[Лекция] Основы российской государственности
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:3860b416f33f79746091b440c0efa62b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261209T165000
+DTEND;TZID=Asia/Omsk:20261209T182000
+SUMMARY:[Практические занятия] Основы российской государственности
+LOCATION:7-304 (УЛК-7
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Практические занятия\nАудитория: 7-304 (УЛК-7
+END:VEVENT
+BEGIN:VEVENT
+UID:085530def8274fa513f814c4ea90fc83@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261210T113500
+DTEND;TZID=Asia/Omsk:20261210T130500
+SUMMARY:[Лабораторные работы] Программное и техническое обеспечение  цифровых систем и технологий (ИСТ-261/2)
+LOCATION:6-404 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лабораторные работы\nАудитория: 6-404 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:dbaa1f4816be6b00a53eb4f2a96a606d@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261210T131500
+DTEND;TZID=Asia/Omsk:20261210T144500
+SUMMARY:[Лабораторные работы] Инфографика (ИСТ-261/2)
+LOCATION:6-428 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb28f54101741d9f9a9f3997e794b0b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261210T151000
+DTEND;TZID=Asia/Omsk:20261210T164000
+SUMMARY:[Лабораторные работы] Инфографика (ИСТ-261/2)
+LOCATION:6-428 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:4e5d6f75064bfff425cc8c92f68a36a1@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261211T094000
+DTEND;TZID=Asia/Omsk:20261211T111000
+SUMMARY:[Лекция] Программирование
+LOCATION:8-418 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\nТип: Лекция\nАудитория: 8-418 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:778a25fbe3d69086070161fd524d0048@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261211T113500
+DTEND;TZID=Asia/Omsk:20261211T130500
+SUMMARY:[Лекция] Физика
+LOCATION:Г-312 (Главный корпус
+DESCRIPTION:Преподаватель: доц.\, к.н. БОГДАНОВА Е.В.\nТип: Лекция\nАудитория: Г-312 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc1267fb074184732909f35c21cbb2@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261211T131500
+DTEND;TZID=Asia/Omsk:20261211T144500
+SUMMARY:[Практические занятия] Математика
+LOCATION:8-516 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Практические занятия\nАудитория: 8-516 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:5a740605fd3bf52870a21f6cd815dc62@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261211T151000
+DTEND;TZID=Asia/Omsk:20261211T164000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-820 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-820 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:3e18bb43c838f79cb8b698db03d88b6e@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261212T113500
+DTEND;TZID=Asia/Omsk:20261212T130500
+SUMMARY:[Лекция] Программное и техническое обеспечение  цифровых систем и технологий
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:7f9191d75631b80826746264e7288038@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261212T131500
+DTEND;TZID=Asia/Omsk:20261212T144500
+SUMMARY:[Практические занятия] Информатика
+LOCATION:6-421 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Практические занятия\nАудитория: 6-421 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:9817b5287ad6f2690f8e92882439c688@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261214T131500
+DTEND;TZID=Asia/Omsk:20261214T144500
+SUMMARY:[Лекция] Программирование
+LOCATION:1-155 (УЛК-1
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\nТип: Лекция\nАудитория: 1-155 (УЛК-1
+END:VEVENT
+BEGIN:VEVENT
+UID:d544350b9e3eeda8cd669326c24eebe6@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261214T151000
+DTEND;TZID=Asia/Omsk:20261214T164000
+SUMMARY:[Лекция] Физика
+LOCATION:Г-312 (Главный корпус
+DESCRIPTION:Преподаватель: доц.\, к.н. БОГДАНОВА Е.В.\nТип: Лекция\nАудитория: Г-312 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:1389e79f69ca6ed53fa7743cc0f523da@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261214T165000
+DTEND;TZID=Asia/Omsk:20261214T182000
+SUMMARY:[Практические занятия] Физика
+LOCATION:Г-304 (Главный корпус
+DESCRIPTION:Преподаватель: доц.\, к.н. ПОЛОНЯНКИН Д.А.\nТип: Практические занятия\nАудитория: Г-304 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9e2064be9807336a5b628fecac5705@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261215T094000
+DTEND;TZID=Asia/Omsk:20261215T111000
+SUMMARY:[Лабораторные работы] Программирование (ИСТ-261/2)
+LOCATION:Г-414 (Главный корпус
+DESCRIPTION:Преподаватель: асс. СИМОНЕНКО А.Е.\nТип: Лабораторные работы\nАудитория: Г-414 (Главный корпус\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:5c4e8051f7a64f9caad887cd559c253c@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261215T131500
+DTEND;TZID=Asia/Omsk:20261215T144500
+SUMMARY:[Практические занятия] Программирование
+LOCATION:8-512 (УЛК-8
+DESCRIPTION:Преподаватель: асс. СИМОНЕНКО А.Е.\nТип: Практические занятия\nАудитория: 8-512 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ba8867f6e90a675808aa467652bbc0@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261216T131500
+DTEND;TZID=Asia/Omsk:20261216T144500
+SUMMARY:[Лекция] Информатика
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ЮДИНА М.Н.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:60a88c9e3f12b04626e8463185915c31@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261216T151000
+DTEND;TZID=Asia/Omsk:20261216T164000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:5-112 (УЛК-5
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 5-112 (УЛК-5\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:b6a61b226bb18225bc8a5d5e23ec8973@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261217T113500
+DTEND;TZID=Asia/Omsk:20261217T130500
+SUMMARY:[Лекция] Программное и техническое обеспечение  цифровых систем и технологий
+LOCATION:6-343 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лекция\nАудитория: 6-343 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:d51d7eeef3d2f29ed498b2f09bc78bd2@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261217T131500
+DTEND;TZID=Asia/Omsk:20261217T144500
+SUMMARY:[Лекция] Математика
+LOCATION:8-220 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Лекция\nАудитория: 8-220 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:88235b2b8a87c2a50f2b19cfb8b16c3c@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261217T151000
+DTEND;TZID=Asia/Omsk:20261217T164000
+SUMMARY:[Практические занятия] Математика
+LOCATION:8-506 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Практические занятия\nАудитория: 8-506 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:ac1a0775b76210208e5d5ce109ac21b6@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261217T165000
+DTEND;TZID=Asia/Omsk:20261217T182000
+SUMMARY:[Практические занятия] Основы российской государственности
+LOCATION:7-304 (УЛК-7
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Практические занятия\nАудитория: 7-304 (УЛК-7
+END:VEVENT
+BEGIN:VEVENT
+UID:7faaa70cd761636a25f7e80e1e2170c6@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261218T094000
+DTEND;TZID=Asia/Omsk:20261218T111000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-503 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-503 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:fa423ac3278d26bbaaff8299bb51b07f@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261218T113500
+DTEND;TZID=Asia/Omsk:20261218T130500
+SUMMARY:[Лекция] Инфографика
+LOCATION:6-311 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лекция\nАудитория: 6-311 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:0f9c2db10e25fd4e7b170a12c0fb58a7@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261219T113500
+DTEND;TZID=Asia/Omsk:20261219T130500
+SUMMARY:[Практические занятия] Иностранный язык
+LOCATION:8-302 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАРАПОВА Т.Н.\nТип: Практические занятия\nАудитория: 8-302 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:99d64c177e8cb2d33cd87151b657e8ed@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261219T131500
+DTEND;TZID=Asia/Omsk:20261219T144500
+SUMMARY:[Практические занятия] Иностранный язык
+LOCATION:8-302 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАРАПОВА Т.Н.\nТип: Практические занятия\nАудитория: 8-302 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:6327829a870467d5818fb3b0a8ba5186@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261219T131500
+DTEND;TZID=Asia/Omsk:20261219T144500
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-311 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-311 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:0711f724e8bb4a0e3bba4409bba06f7b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261219T151000
+DTEND;TZID=Asia/Omsk:20261219T164000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-311 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-311 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:99c039b3089502c9046e234f906ded60@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261219T165000
+DTEND;TZID=Asia/Omsk:20261219T182000
+SUMMARY:[Практические занятия] Информатика
+LOCATION:6-407 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Практические занятия\nАудитория: 6-407 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:53a639caadb2a73d3f09d59c44c27a98@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261221T113500
+DTEND;TZID=Asia/Omsk:20261221T130500
+SUMMARY:[Практические занятия] Проектная деятельность
+LOCATION:6-407 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. АНАШКИНА Н.А.\nТип: Практические занятия\nАудитория: 6-407 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:b60ba5478e786e88c133b87b2bfd5e46@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261221T131500
+DTEND;TZID=Asia/Omsk:20261221T144500
+SUMMARY:[Лекция] Инфографика
+LOCATION:6-210 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лекция\nАудитория: 6-210 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc26c17465a2285bcb1985c3f93f5ca@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261221T151000
+DTEND;TZID=Asia/Omsk:20261221T164000
+SUMMARY:[Лекция] Инфографика
+LOCATION:6-210 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лекция\nАудитория: 6-210 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:09a27028484aff83d4be43599ec6313d@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261221T165000
+DTEND;TZID=Asia/Omsk:20261221T182000
+SUMMARY:[Лекция] Основы российской государственности
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:4e281702583d5f6f710a8a8d416e6c73@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261222T080000
+DTEND;TZID=Asia/Omsk:20261222T093000
+SUMMARY:[Лекция] Математика
+LOCATION:8-220 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Лекция\nАудитория: 8-220 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:ff99fd6ce27cffc5e01bfc25dcddf7f4@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261222T094000
+DTEND;TZID=Asia/Omsk:20261222T111000
+SUMMARY:[Лекция] Программное и техническое обеспечение  цифровых систем и технологий
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:7e9e54e1dac1fb857d32b5523f1ff94d@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261222T113500
+DTEND;TZID=Asia/Omsk:20261222T130500
+SUMMARY:[Лабораторные работы] Физика (ИСТ-261/2)
+LOCATION:Г-306 (Главный корпус
+DESCRIPTION:Преподаватель: асс. ГЛУХОВЕРЯ Е.Г.\nТип: Лабораторные работы\nАудитория: Г-306 (Главный корпус\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:a3052b0e797d17fc91cd8527af232473@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261223T080000
+DTEND;TZID=Asia/Omsk:20261223T093000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-216 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-216 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:98cd3469a6b5e4925e0cc4f1e04e301b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261223T094000
+DTEND;TZID=Asia/Omsk:20261223T111000
+SUMMARY:[Практические занятия] Проектная деятельность
+LOCATION:6-406 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. АНАШКИНА Н.А.\nТип: Практические занятия\nАудитория: 6-406 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:b74c7a636c7eb7fcf34ffe6b10a02c2b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261223T113500
+DTEND;TZID=Asia/Omsk:20261223T130500
+SUMMARY:[Практические занятия] Физическая культура и спорт (ИСТ-261/2)
+LOCATION:ФК-Спортзал (Физкультурно-оздоровительный комплекс
+DESCRIPTION:Преподаватель: доц.\, к.н. АЛЬЖАНОВ Х.Х.\nТип: Практические занятия\nАудитория: ФК-Спортзал (Физкультурно-оздоровительный комплекс\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:86096768b278641fb68b5cbebb28af58@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261223T131500
+DTEND;TZID=Asia/Omsk:20261223T144500
+SUMMARY:[Лекция] Основы российской государственности
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:d67ece18b52d24a92d6c57b4e4a28c10@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261224T113500
+DTEND;TZID=Asia/Omsk:20261224T130500
+SUMMARY:[Лабораторные работы] Программное и техническое обеспечение  цифровых систем и технологий (ИСТ-261/2)
+LOCATION:6-404 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лабораторные работы\nАудитория: 6-404 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:4a744ae3e674e01806a504f2836bb7cd@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261224T131500
+DTEND;TZID=Asia/Omsk:20261224T144500
+SUMMARY:[Лабораторные работы] Инфографика (ИСТ-261/2)
+LOCATION:6-428 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:1e1830f8bd752c1d9d8dcef224e04703@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261224T151000
+DTEND;TZID=Asia/Omsk:20261224T164000
+SUMMARY:[Лабораторные работы] Инфографика (ИСТ-261/2)
+LOCATION:6-428 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:c0d541c063a7f53399a25272824b9567@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261225T094000
+DTEND;TZID=Asia/Omsk:20261225T111000
+SUMMARY:[Лекция] Программирование
+LOCATION:8-418 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\nТип: Лекция\nАудитория: 8-418 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:7a9156d7418fb27ff3ddd709fa8e9b66@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261225T113500
+DTEND;TZID=Asia/Omsk:20261225T130500
+SUMMARY:[Лекция] Физика
+LOCATION:Г-312 (Главный корпус
+DESCRIPTION:Преподаватель: доц.\, к.н. БОГДАНОВА Е.В.\nТип: Лекция\nАудитория: Г-312 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d43d3ca016a119777b7e701411c203@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261225T131500
+DTEND;TZID=Asia/Omsk:20261225T144500
+SUMMARY:[Практические занятия] Математика
+LOCATION:8-516 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Практические занятия\nАудитория: 8-516 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:42d3f3dcf28ca69cef2ab2da9a3ca27b@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261225T151000
+DTEND;TZID=Asia/Omsk:20261225T164000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:8-820 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 8-820 (УЛК-8\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:575310595a54471d38369a485921b202@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261226T080000
+DTEND;TZID=Asia/Omsk:20261226T093000
+SUMMARY:[Лекция] Программное и техническое обеспечение  цифровых систем и технологий
+LOCATION:6-200 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лекция\nАудитория: 6-200 (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:555633895d54d67a9f8322ccf9edf5fe@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261226T094000
+DTEND;TZID=Asia/Omsk:20261226T111000
+SUMMARY:[Лекция] Математика
+LOCATION:8-220 (УЛК-8
+DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип: Лекция\nАудитория: 8-220 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:710f6937366f35c62e438ce42db15b91@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261228T131500
+DTEND;TZID=Asia/Omsk:20261228T144500
+SUMMARY:[Лекция] Программирование
+LOCATION:1-155 (УЛК-1
+DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\nТип: Лекция\nАудитория: 1-155 (УЛК-1
+END:VEVENT
+BEGIN:VEVENT
+UID:99ff1fb6673198b73ae042ad48bb4512@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261228T151000
+DTEND;TZID=Asia/Omsk:20261228T164000
+SUMMARY:[Лекция] Физика
+LOCATION:Г-312 (Главный корпус
+DESCRIPTION:Преподаватель: проф.\, д.н. КРОПОТИН О.В.\nТип: Лекция\nАудитория: Г-312 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:8d2edb841d5199a057cc898e96a21d98@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261228T165000
+DTEND;TZID=Asia/Omsk:20261228T182000
+SUMMARY:[Практические занятия] Физика
+LOCATION:Г-304 (Главный корпус
+DESCRIPTION:Преподаватель: доц.\, к.н. ПОЛОНЯНКИН Д.А.\nТип: Практические занятия\nАудитория: Г-304 (Главный корпус
+END:VEVENT
+BEGIN:VEVENT
+UID:ded159968ffb0bae4d180bea9229a415@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261229T131500
+DTEND;TZID=Asia/Omsk:20261229T144500
+SUMMARY:[Практические занятия] Программирование
+LOCATION:8-512 (УЛК-8
+DESCRIPTION:Преподаватель: асс. СИМОНЕНКО А.Е.\nТип: Практические занятия\nАудитория: 8-512 (УЛК-8
+END:VEVENT
+BEGIN:VEVENT
+UID:7a66b1b67ba8a1720487811bf0b4a591@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261229T151000
+DTEND;TZID=Asia/Omsk:20261229T164000
+SUMMARY:[Лабораторные работы] Программное и техническое обеспечение  цифровых систем и технологий (ИСТ-261/2)
+LOCATION:6-417 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\nТип: Лабораторные работы\nАудитория: 6-417 (УЛК-6\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:b07f4506c2172588df7120da76b93165@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261229T165000
+DTEND;TZID=Asia/Omsk:20261229T182000
+SUMMARY:[Практические занятия] Основы российской государственности
+LOCATION:7-415 (УЛК-7
+DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТип: Практические занятия\nАудитория: 7-415 (УЛК-7
+END:VEVENT
+BEGIN:VEVENT
+UID:913bff09ed7e919be356f7ba48eb0744@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261230T131500
+DTEND;TZID=Asia/Omsk:20261230T144500
+SUMMARY:[Лекция] Информатика
+LOCATION:6-200а (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Лекция\nАудитория: 6-200а (УЛК-6
+END:VEVENT
+BEGIN:VEVENT
+UID:52c9f6b74e0b2988f01a6e94b3010d3d@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261230T151000
+DTEND;TZID=Asia/Omsk:20261230T164000
+SUMMARY:[Практические занятия] Иностранный язык (ИСТ-261/2)
+LOCATION:5-112 (УЛК-5
+DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТип: Практические занятия\nАудитория: 5-112 (УЛК-5\nПодгруппа: ИСТ-261/2
+END:VEVENT
+BEGIN:VEVENT
+UID:186c7d6641ca68651e0cb82522acb2d2@omgtu.local
+DTSTAMP:20261208T162756Z
+DTSTART;TZID=Asia/Omsk:20261230T165000
+DTEND;TZID=Asia/Omsk:20261230T182000
+SUMMARY:[Практические занятия] Информатика
+LOCATION:6-407 (УЛК-6
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Практические занятия\nАудитория: 6-407 (УЛК-6
+END:VEVENT
+END:VCALENDAR

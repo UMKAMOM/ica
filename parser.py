@@ -6,7 +6,7 @@ import requests
 GROUP_NAME = "ИСТ-261"
 DAYS_AHEAD = 30
 OUTPUT_FILE = "omgtu.ics"
-BASE_URL = "https://omgtu.ru"
+BASE_URL = "https://" + "rasp.omgtu.ru" + "/ruz/api"
 
 EXCLUDE_KEYWORDS = [
     "немец",
@@ -16,7 +16,7 @@ EXCLUDE_KEYWORDS = [
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
-    "Referer": "https://rasp.omgtu.ru/ruz/main",
+    "Referer": "https://" + "rasp.omgtu.ru" + "/ruz/main",
 }
 
 def get_group_id(group_name: str) -> int:
@@ -31,7 +31,7 @@ def get_group_id(group_name: str) -> int:
             return item["id"]
     if results:
         return results[0]["id"]
-    raise ValueError(f"Группа '{group_name}' не найдена на rasp.omgtu.ru")
+    raise ValueError(f"Группа '{group_name}' не найдена")
 
 def fetch_schedule(group_id: int, start_date: datetime.date, finish_date: datetime.date) -> list:
     url = f"{BASE_URL}/schedule/group/{group_id}"

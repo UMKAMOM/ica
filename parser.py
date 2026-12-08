@@ -3,22 +3,26 @@ import hashlib
 import requests
 
 # === НАСТРОЙКИ ===
-GROUP_NAME = "ИСТ-261"  # <-- ВПИШИ СВОЮ ГРУППУ КАК НА САЙТЕ RASP.OMGTU.RU
-DAYS_AHEAD = 30         # На сколько дней вперед выгружать пары
+GROUP_NAME = "ИСТ-261"
+DAYS_AHEAD = 30
 OUTPUT_FILE = "omgtu.ics"
 BASE_URL = "https://omgtu.ru"
 
-# Слова-исключения (в нижнем регистре). Если встретятся в предмете или подгруппе — пара не добавится
 EXCLUDE_KEYWORDS = [
-    "немец",      # Исключит "Немецкий язык", "(немецкий)" и т.д.
-    "француз",    # На всякий случай, если в потоке есть и французский (можешь убрать)
+    "немец",
+    "француз",
 ]
 
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Referer": "https://rasp.omgtu.ru/ruz/main",
+}
+
 def get_group_id(group_name: str) -> int:
-    """Ищет внутренний ID группы по её названию."""
     url = f"{BASE_URL}/search"
     params = {"term": group_name, "type": "group"}
-    resp = requests.get(url, params=params, timeout=15)
+    resp = requests.get(url, params=params, headers=HEADERS, timeout=15)
     resp.raise_for_status()
     results = resp.json()
     
@@ -30,19 +34,17 @@ def get_group_id(group_name: str) -> int:
     raise ValueError(f"Группа '{group_name}' не найдена на rasp.omgtu.ru")
 
 def fetch_schedule(group_id: int, start_date: datetime.date, finish_date: datetime.date) -> list:
-    """Забирает список пар в формате JSON."""
     url = f"{BASE_URL}/schedule/group/{group_id}"
     params = {
         "start": start_date.strftime("%Y.%m.%d"),
         "finish": finish_date.strftime("%Y.%m.%d"),
         "lng": 1
     }
-    resp = requests.get(url, params=params, timeout=15)
+    resp = requests.get(url, params=params, headers=HEADERS, timeout=15)
     resp.raise_for_status()
     return resp.json()
 
 def escape_ics(text: str) -> str:
-    """Экранирует спецсимволы для стандарта .ics."""
     if not text:
         return ""
     return (
@@ -53,8 +55,6 @@ def escape_ics(text: str) -> str:
     )
 
 def should_skip_lesson(lesson: dict) -> bool:
-    """Проверяет, нужно ли пропустить пару по стоп-словам."""
-    # Собираем все текстовые поля пары в одну строку для проверки
     check_text = " ".join([
         str(lesson.get("discipline", "")),
         str(lesson.get("subGroup", "")),
@@ -68,7 +68,6 @@ def should_skip_lesson(lesson: dict) -> bool:
     return False
 
 def generate_ics(lessons: list, filename: str):
-    """Собирает стандартный .ics файл с привязкой к часовому поясу Омска (UTC+6)."""
     now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     
     lines = [

@@ -1,0 +1,18 @@
+{
+  "group_id": 422,
+  "days_ahead": 30,
+  "default_road_to_uni_minutes": 60,
+  "road_to_uni_by_time": {
+    "08:00": 120,
+    "09:40": 80,
+    "11:35": 15
+  },
+  "road_home_minutes": 60,
+  "road_to_uni_title": "🚌 Выезд в вуз",
+  "road_home_title": "🏠 Еду домой",
+  "exclude_keywords": [
+    "ист-261/1",
+    "немец",
+    "француз"
+  ]
+}

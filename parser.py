@@ -1,20 +1,19 @@
 import datetime
 import hashlib
+import json
 import requests
 
-# === НАСТРОЙКИ ===
-GROUP_ID = 422  # Группа ИСТ-261
-DAYS_AHEAD = 30
-OUTPUT_FILE = "omgtu.ics"
+with open("config.json", "r", encoding="utf-8") as f:
+    CONFIG = json.load(f)
+
+GROUP_ID = CONFIG["group_id"]
+DAYS_AHEAD = CONFIG["days_ahead"]
+EXCLUDE_KEYWORDS = CONFIG["exclude_keywords"]
+DEFAULT_ROAD_TO = CONFIG["default_road_to_uni_minutes"]
+ROAD_TO_BY_TIME = CONFIG.get("road_to_uni_by_time", {})
+ROAD_HOME_MIN = CONFIG["road_home_minutes"]
+
 SCHEDULE_URL = "https://" + f"rasp.omgtu.ru/api/schedule/group/{GROUP_ID}"
-
-# Исключаем первую подгруппу (ИСТ-261/1) и чужие языки
-EXCLUDE_KEYWORDS = [
-    "ист-261/1",  # Уберет все пары 1-й подгруппы (включая иностранный Терентьевой)
-    "немец",      # На случай если предмет будет называться прямо "Немецкий язык"
-    "француз",    # На случай французского языка
-]
-
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
@@ -42,7 +41,6 @@ def escape_ics(text: str) -> str:
     )
 
 def should_skip_lesson(lesson: dict) -> bool:
-    # Собираем все поля, где может быть указана подгруппа или язык
     subgroups_list = " ".join([
         str(sg.get("subgroup", "")) for sg in (lesson.get("listSubGroups") or [])
     ])
@@ -54,41 +52,69 @@ def should_skip_lesson(lesson: dict) -> bool:
         str(lesson.get("note", "")),
     ]).lower()
 
-    for word in EXCLUDE_KEYWORDS:
-        if word.lower() in check_text:
-            return True
-    return False
+    return any(word.lower() in check_text for word in EXCLUDE_KEYWORDS)
 
-def generate_ics(lessons: list, filename: str):
+def make_event(dtstart: datetime.datetime, dtend: datetime.datetime, summary: str, location: str = "", description: str = "") -> list:
     now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    start_str = dtstart.strftime("%Y%m%dT%H%M%S")
+    end_str = dtend.strftime("%Y%m%dT%H%M%S")
     
+    raw_uid = f"{start_str}-{summary}-{location}"
+    uid = hashlib.md5(raw_uid.encode("utf-8")).hexdigest() + "@omgtu.local"
+
+    return [
+        "BEGIN:VEVENT",
+        f"UID:{uid}",
+        f"DTSTAMP:{now_utc}",
+        f"DTSTART;TZID=Asia/Omsk:{start_str}",
+        f"DTEND;TZID=Asia/Omsk:{end_str}",
+        f"SUMMARY:{escape_ics(summary)}",
+        f"LOCATION:{escape_ics(location)}",
+        f"DESCRIPTION:{escape_ics(description)}",
+        "END:VEVENT",
+    ]
+
+def save_ics(events_lines: list, cal_name: str, filename: str):
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "PRODID:-//OmGTU Schedule Parser//RU",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        "X-WR-CALNAME:Пары ОмГТУ (ИСТ-261/2)",
+        f"X-WR-CALNAME:{cal_name}",
         "X-WR-TIMEZONE:Asia/Omsk",
-    ]
+    ] + events_lines + ["END:VCALENDAR"]
 
-    added_count = 0
-    skipped_count = 0
+    with open(filename, "w", encoding="utf-8") as f:
+        f.write("\r\n".join(lines) + "\r\n")
+
+def process_and_save(lessons: list):
+    lection_events = []
+    lab_events = []
+    road_events = []
+    days_bounds = {}
 
     for lesson in lessons:
         if should_skip_lesson(lesson):
-            skipped_count += 1
             continue
 
-        date_str = lesson.get("date", "").replace(".", "")
-        begin_time = lesson.get("beginLesson", "").replace(":", "") + "00"
-        end_time = lesson.get("endLesson", "").replace(":", "") + "00"
-        
-        if not (date_str and begin_time and end_time):
+        date_raw = lesson.get("date", "")
+        begin_raw = lesson.get("beginLesson", "")
+        end_raw = lesson.get("endLesson", "")
+        if not (date_raw and begin_raw and end_raw):
             continue
 
-        dtstart = f"{date_str}T{begin_time}"
-        dtend = f"{date_str}T{end_time}"
+        dtstart = datetime.datetime.strptime(f"{date_raw} {begin_raw}", "%Y.%m.%d %H:%M")
+        dtend = datetime.datetime.strptime(f"{date_raw} {end_raw}", "%Y.%m.%d %H:%M")
+
+        day_key = dtstart.date()
+        if day_key not in days_bounds:
+            days_bounds[day_key] = [dtstart, dtend]
+        else:
+            if dtstart < days_bounds[day_key][0]:
+                days_bounds[day_key][0] = dtstart
+            if dtend > days_bounds[day_key][1]:
+                days_bounds[day_key][1] = dtend
 
         discipline = lesson.get("discipline", "Занятие").strip()
         kind = lesson.get("kindOfWork", "").strip()
@@ -97,49 +123,45 @@ def generate_ics(lessons: list, filename: str):
         lecturer = lesson.get("lecturer", "").strip()
         subgroup = str(lesson.get("subGroup") or "").strip()
 
-        summary = f"[{kind}] {discipline}" if kind else discipline
-        if subgroup:
-            summary += f" ({subgroup})"
-            
+        # Формируем наглядный заголовок: "🏛 8-220 • [Лекция] Математика"
+        place_tag = f"🏛 {auditorium} • " if auditorium else ""
+        kind_tag = f"[{kind}] " if kind else ""
+        summary = f"{place_tag}{kind_tag}{discipline}"
+
         location = f"{auditorium} ({building})".strip(" ()")
-        
-        desc_parts = [
-            f"Преподаватель: {lecturer}",
-            f"Тип: {kind}",
-            f"Аудитория: {location}",
-        ]
+        desc_parts = [f"Преподаватель: {lecturer}", f"Тип: {kind}", f"Аудитория: {location}"]
         if subgroup:
             desc_parts.append(f"Подгруппа: {subgroup}")
         description = "\n".join(desc_parts)
 
-        raw_uid = f"{dtstart}-{discipline}-{auditorium}-{subgroup}"
-        uid = hashlib.md5(raw_uid.encode("utf-8")).hexdigest() + "@omgtu.local"
+        ev = make_event(dtstart, dtend, summary, location, description)
+        
+        if "лекц" in kind.lower():
+            lection_events.extend(ev)
+        else:
+            lab_events.extend(ev)
 
-        lines.extend([
-            "BEGIN:VEVENT",
-            f"UID:{uid}",
-            f"DTSTAMP:{now_utc}",
-            f"DTSTART;TZID=Asia/Omsk:{dtstart}",
-            f"DTEND;TZID=Asia/Omsk:{dtend}",
-            f"SUMMARY:{escape_ics(summary)}",
-            f"LOCATION:{escape_ics(location)}",
-            f"DESCRIPTION:{escape_ics(description)}",
-            "END:VEVENT",
-        ])
-        added_count += 1
+    # Генерируем блоки дороги с учетом точного времени начала первой пары
+    for day, (first_start, last_end) in sorted(days_bounds.items()):
+        first_time_str = first_start.strftime("%H:%M")
+        road_to_minutes = ROAD_TO_BY_TIME.get(first_time_str, DEFAULT_ROAD_TO)
 
-    lines.append("END:VCALENDAR")
+        if road_to_minutes > 0:
+            r_start = first_start - datetime.timedelta(minutes=road_to_minutes)
+            road_events.extend(make_event(r_start, first_start, CONFIG["road_to_uni_title"]))
+        if ROAD_HOME_MIN > 0:
+            r_end = last_end + datetime.timedelta(minutes=ROAD_HOME_MIN)
+            road_events.extend(make_event(last_end, r_end, CONFIG["road_home_title"]))
 
-    with open(filename, "w", encoding="utf-8") as f:
-        f.write("\r\n".join(lines) + "\r\n")
-    
-    print(f"Успех! Сохранено пар: {added_count}. Пропущено по фильтру: {skipped_count}.")
+    save_ics(lection_events, "ОмГТУ — Лекции", "lections.ics")
+    save_ics(lab_events, "ОмГТУ — Лабы и практики", "labs.ics")
+    save_ics(road_events, "ОмГТУ — Дорога", "road.ics")
+    print("Готово! Файлы lections.ics, labs.ics и road.ics обновлены.")
 
 if __name__ == "__main__":
     today = datetime.date.today()
     start = today - datetime.timedelta(days=today.weekday())
     finish = today + datetime.timedelta(days=DAYS_AHEAD)
 
-    print(f"Загружаем расписание для ID {GROUP_ID} с {start} по {finish}...")
     lessons = fetch_schedule(start, finish)
-    generate_ics(lessons, OUTPUT_FILE)
+    process_and_save(lessons)

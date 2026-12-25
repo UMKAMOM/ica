@@ -7,7 +7,7 @@ X-WR-CALNAME:ОмГТУ — Лабы и практики
 X-WR-TIMEZONE:Asia/Omsk
 BEGIN:VEVENT
 UID:bf81a3cacdeb380c857e8ab56ae1b04a@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261221T113500
 DTEND;TZID=Asia/Omsk:20261221T130500
 SUMMARY:🏛 6-407 • [Практические занятия] Проектная деятельность
@@ -16,7 +16,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. АНАШКИНА Н.А.
 END:VEVENT
 BEGIN:VEVENT
 UID:e59078b85afd16d908bd7ed131ab3719@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261222T113500
 DTEND;TZID=Asia/Omsk:20261222T130500
 SUMMARY:🏛 Г-306 • [Лабораторные работы] Физика
@@ -25,7 +25,7 @@ DESCRIPTION:Преподаватель: асс. ГЛУХОВЕРЯ Е.Г.\nТи�
 END:VEVENT
 BEGIN:VEVENT
 UID:20d0900a7dd2467bbdc9cdb96ad15876@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261223T080000
 DTEND;TZID=Asia/Omsk:20261223T093000
 SUMMARY:🏛 8-216 • [Практические занятия] Иностранный язык
@@ -34,7 +34,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТ
 END:VEVENT
 BEGIN:VEVENT
 UID:dddb75d974f5fb8abee2792c642e1f3b@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261223T094000
 DTEND;TZID=Asia/Omsk:20261223T111000
 SUMMARY:🏛 6-406 • [Практические занятия] Проектная деятельность
@@ -43,7 +43,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. АНАШКИНА Н.А.
 END:VEVENT
 BEGIN:VEVENT
 UID:a97143aecaeb5df691fbd475e848126e@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261223T113500
 DTEND;TZID=Asia/Omsk:20261223T130500
 SUMMARY:🏛 ФК-Спортзал • [Практические занятия] Физическая культура и спорт
@@ -52,7 +52,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. АЛЬЖАНОВ Х.Х.
 END:VEVENT
 BEGIN:VEVENT
 UID:4ba38f0f251bbf1754f0297942b73293@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261224T113500
 DTEND;TZID=Asia/Omsk:20261224T130500
 SUMMARY:🏛 6-404 • [Лабораторные работы] Программное и техническое обеспечение  цифровых систем и технологий
@@ -61,25 +61,25 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:1e2b975605ebfcdddded8ae1494ff40d@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261224T131500
 DTEND;TZID=Asia/Omsk:20261224T144500
 SUMMARY:🏛 6-428 • [Лабораторные работы] Инфографика
 LOCATION:6-428 (УЛК-6
-DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
 END:VEVENT
 BEGIN:VEVENT
 UID:ce3e81ac41c2db5978bba7dfd6d99bfd@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261224T151000
 DTEND;TZID=Asia/Omsk:20261224T164000
 SUMMARY:🏛 6-428 • [Лабораторные работы] Инфографика
 LOCATION:6-428 (УЛК-6
-DESCRIPTION:Преподаватель: доц.\, к.н. ТКАЧЕНКО О.Н.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
+DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.\nТип: Лабораторные работы\nАудитория: 6-428 (УЛК-6\nПодгруппа: ИСТ-261/2
 END:VEVENT
 BEGIN:VEVENT
 UID:3c69b81df9da585dd41211e8094fb971@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261225T131500
 DTEND;TZID=Asia/Omsk:20261225T144500
 SUMMARY:🏛 8-516 • [Практические занятия] Математика
@@ -88,7 +88,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. БОВА Т.И.\nТип
 END:VEVENT
 BEGIN:VEVENT
 UID:e0bf539ae1c1bf380b1dcc7742266d50@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261225T151000
 DTEND;TZID=Asia/Omsk:20261225T164000
 SUMMARY:🏛 8-820 • [Практические занятия] Иностранный язык
@@ -97,7 +97,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТ
 END:VEVENT
 BEGIN:VEVENT
 UID:370f1964f2977c52841a2b6e4e59b41f@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261228T165000
 DTEND;TZID=Asia/Omsk:20261228T182000
 SUMMARY:🏛 Г-304 • [Практические занятия] Физика
@@ -106,7 +106,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ПОЛОНЯНКИН Д
 END:VEVENT
 BEGIN:VEVENT
 UID:bd395ddd8b22cddbf1952ed59f7a4a08@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261229T131500
 DTEND;TZID=Asia/Omsk:20261229T144500
 SUMMARY:🏛 8-512 • [Практические занятия] Программирование
@@ -115,7 +115,7 @@ DESCRIPTION:Преподаватель: асс. СИМОНЕНКО А.Е.\nТи�
 END:VEVENT
 BEGIN:VEVENT
 UID:916b160894779a856256e07bf2dacdcf@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261229T151000
 DTEND;TZID=Asia/Omsk:20261229T164000
 SUMMARY:🏛 6-417 • [Лабораторные работы] Программное и техническое обеспечение  цифровых систем и технологий
@@ -124,7 +124,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:3dfb7af2e68258c628cfd052a754b42e@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261229T165000
 DTEND;TZID=Asia/Omsk:20261229T182000
 SUMMARY:🏛 7-415 • [Практические занятия] Основы российской государственности
@@ -133,7 +133,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ОПОЛЕВ П.В.\nТ
 END:VEVENT
 BEGIN:VEVENT
 UID:d26ad62d78df54ee5f75ac12f680660f@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261230T151000
 DTEND;TZID=Asia/Omsk:20261230T164000
 SUMMARY:🏛 5-112 • [Практические занятия] Иностранный язык
@@ -142,7 +142,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. КЕРБЕР Е.В.\nТ
 END:VEVENT
 BEGIN:VEVENT
 UID:bd12fea3b6deab150ad8c4b60e5d936e@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20261230T165000
 DTEND;TZID=Asia/Omsk:20261230T182000
 SUMMARY:🏛 6-407 • [Практические занятия] Информатика
@@ -151,7 +151,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. МАКАРОВА Т.В.
 END:VEVENT
 BEGIN:VEVENT
 UID:9a00ef70cca715bd13050caf70271ac1@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270109T131500
 DTEND;TZID=Asia/Omsk:20270109T144500
 SUMMARY:🏛 8-311 • [Практические занятия] Иностранный язык
@@ -160,7 +160,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАРАПОВА Т.Н.
 END:VEVENT
 BEGIN:VEVENT
 UID:ebfed4af6351222a00b64c7ce0d0ac97@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270109T151000
 DTEND;TZID=Asia/Omsk:20270109T164000
 SUMMARY:🏛 8-311 • [Практические занятия] Иностранный язык
@@ -169,7 +169,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАРАПОВА Т.Н.
 END:VEVENT
 BEGIN:VEVENT
 UID:23b473d11a131f3c7de7674abf5c3055@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270112T113500
 DTEND;TZID=Asia/Omsk:20270112T130500
 SUMMARY:🏛 8-512 • [Консультации перед экзаменом] Программирование
@@ -178,7 +178,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:118688e8c2ac122f3b34b1fc75b087c8@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270114T113500
 DTEND;TZID=Asia/Omsk:20270114T130500
 SUMMARY:🏛 8-512 • [Экзамен] Программирование
@@ -187,7 +187,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2bc3454700b5dd9293a8e90637938584@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270114T131500
 DTEND;TZID=Asia/Omsk:20270114T144500
 SUMMARY:🏛 8-512 • [Экзамен] Программирование
@@ -196,7 +196,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:c685d0a31cee93b61e34656e9308e50b@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270114T151000
 DTEND;TZID=Asia/Omsk:20270114T164000
 SUMMARY:🏛 8-512 • [Экзамен] Программирование
@@ -205,7 +205,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ШАФЕЕВА О.П.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:d2a7c9d54cc9ed249a9300014514b113@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270115T080000
 DTEND;TZID=Asia/Omsk:20270115T093000
 SUMMARY:🏛 6-407 • [Консультации перед экзаменом] Программное и техническое обеспечение  цифровых систем и технологий
@@ -214,7 +214,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bd0b3cfe54849ecc88a066522ba6dd77@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270118T094000
 DTEND;TZID=Asia/Omsk:20270118T111000
 SUMMARY:🏛 6-406 • [Экзамен] Программное и техническое обеспечение  цифровых систем и технологий
@@ -223,7 +223,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2908e159e31173c6d86fc080201cb3ea@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270118T113500
 DTEND;TZID=Asia/Omsk:20270118T130500
 SUMMARY:🏛 6-406 • [Экзамен] Программное и техническое обеспечение  цифровых систем и технологий
@@ -232,7 +232,7 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:e46095c7202bad53f51df3659c9374cc@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270118T131500
 DTEND;TZID=Asia/Omsk:20270118T144500
 SUMMARY:🏛 6-406 • [Экзамен] Программное и техническое обеспечение  цифровых систем и технологий
@@ -241,38 +241,38 @@ DESCRIPTION:Преподаватель: доц.\, к.н. ГОЛУНОВ А.В.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ddac21d779102fadc290dfc5a46fd6ef@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270119T151000
 DTEND;TZID=Asia/Omsk:20270119T164000
 SUMMARY:🏛 Г-304 • [Консультации перед экзаменом] Физика
 LOCATION:Г-304 (Главный корпус
-DESCRIPTION:Преподаватель: доц.\, к.н. ЕГОРОВА В.А.\nТип: Консультации перед экзаменом\nАудитория: Г-304 (Главный корпус
+DESCRIPTION:Преподаватель: проф.\, д.н. КРОПОТИН О.В.\nТип: Консультации перед экзаменом\nАудитория: Г-304 (Главный корпус
 END:VEVENT
 BEGIN:VEVENT
 UID:61e65c115773ba88dbd222cf15ad01a3@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270121T113500
 DTEND;TZID=Asia/Omsk:20270121T130500
 SUMMARY:🏛 Г-301 • [Экзамен] Физика
 LOCATION:Г-301 (Главный корпус
-DESCRIPTION:Преподаватель: доц.\, к.н. ЕГОРОВА В.А.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
+DESCRIPTION:Преподаватель: проф.\, д.н. КРОПОТИН О.В.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
 END:VEVENT
 BEGIN:VEVENT
 UID:393d2816618db6b3ffaa8378ff9a3930@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270121T131500
 DTEND;TZID=Asia/Omsk:20270121T144500
 SUMMARY:🏛 Г-301 • [Экзамен] Физика
 LOCATION:Г-301 (Главный корпус
-DESCRIPTION:Преподаватель: доц.\, к.н. ЕГОРОВА В.А.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
+DESCRIPTION:Преподаватель: проф.\, д.н. КРОПОТИН О.В.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
 END:VEVENT
 BEGIN:VEVENT
 UID:8495e5e0637e3af00f41e40915e6bdaf@omgtu.local
-DTSTAMP:20261224T045153Z
+DTSTAMP:20261225T043835Z
 DTSTART;TZID=Asia/Omsk:20270121T151000
 DTEND;TZID=Asia/Omsk:20270121T164000
 SUMMARY:🏛 Г-301 • [Экзамен] Физика
 LOCATION:Г-301 (Главный корпус
-DESCRIPTION:Преподаватель: доц.\, к.н. ЕГОРОВА В.А.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
+DESCRIPTION:Преподаватель: проф.\, д.н. КРОПОТИН О.В.\nТип: Экзамен\nАудитория: Г-301 (Главный корпус
 END:VEVENT
 END:VCALENDAR
